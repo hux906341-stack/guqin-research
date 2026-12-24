@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"t01","type":"text","text":"**1929年前后**\n\n长沙购入，前藏者待核 → 李静\n\n琴人网络梳理 · 第5.4节","x":770,"y":220,"width":340,"height":180},
+		{"id":"t03","type":"text","text":"**时间待核**\n\n李静 → 李琬玉\n\n生平与交游考证 · 第三节（五）","x":770,"y":440,"width":340,"height":180},
+		{"id":"t05","type":"text","text":"**1979年**\n\n程宽 → 故宫博物院\n\n章华英论文 · 程宽购琴段","x":770,"y":660,"width":340,"height":180},
+		{"id":"t04","type":"text","text":"**1944年秋冬**\n\n北京地安门某银号（抵押环节） → 程宽\n\n章华英论文 · 程宽购琴段","x":840,"y":920,"width":340,"height":180},
+		{"id":"t02","type":"text","text":"**1954年（研究稿记载）**\n\n省文管会 → 湖南省博物馆\n\n琴人网络梳理 · 第5.4、11.2节","x":770,"y":-14,"width":340,"height":180},
+		{"id":"t00","type":"text","text":"**入藏经过待核**\n\n李静旧藏 → 湖南博物院藏\n\n琴人网络梳理 · 第5.2、11.2节","x":770,"y":-260,"width":340,"height":180},
+		{"id":"i00","type":"file","file":"器物/01 湘博著录李氏旧藏（8琴）/独幽.md","x":-60,"y":-426,"width":480,"height":446},
+		{"id":"i01","type":"file","file":"器物/01 湘博著录李氏旧藏（8琴）/万壑松风.md","x":-60,"y":54,"width":480,"height":166},
+		{"id":"i02","type":"file","file":"器物/02 文献所记藏琴（6条）/飞泉（李静自述）.md","x":-60,"y":260,"width":480,"height":300},
+		{"id":"i03","type":"file","file":"器物/03 旧藏归属待核（3琴）/飞泉（故宫博物院藏）.md","x":-60,"y":620,"width":480,"height":166},
+		{"id":"i04","type":"file","file":"器物/01 湘博著录李氏旧藏（8琴）/飞泉（湖南博物院藏）.md","x":-60,"y":837,"width":480,"height":166},
+		{"id":"i05","type":"file","file":"器物/02 文献所记藏琴（6条）/百衲（李静日记所记）.md","x":-60,"y":1040,"width":480,"height":240}
+	],
+	"edges":[
+		{"id":"c00","fromNode":"i00","fromSide":"right","toNode":"t00","toSide":"left","label":"流传记载"},
+		{"id":"c01","fromNode":"i01","fromSide":"right","toNode":"t01","toSide":"left","label":"流传记载"},
+		{"id":"c02","fromNode":"i01","fromSide":"right","toNode":"t02","toSide":"left","label":"流传记载"},
+		{"id":"c03","fromNode":"i02","fromSide":"right","toNode":"t03","toSide":"left","label":"流传记载"},
+		{"id":"c04","fromNode":"i03","fromSide":"right","toNode":"t04","toSide":"left","label":"流传记载"},
+		{"id":"c05","fromNode":"i03","fromSide":"right","toNode":"t05","toSide":"left","label":"流传记载"}
+	]
+}

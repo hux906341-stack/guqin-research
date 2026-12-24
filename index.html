@@ -1,0 +1,267 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>古琴数字档案与湖南琴学研究</title><style>
+:root{--ink:#292e27;--muted:#777b6e;--paper:#f6f4ed;--green:#334d40;--rule:#deded2;--gold:#a37b43}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei",sans-serif;font-size:14px}button,input,select{font:inherit}button,a{cursor:pointer}a{color:var(--green)}button{border:0;background:none;color:inherit}header{background:#263d33;color:#fff;padding:22px 5%;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:13px}.seal{border:1px solid #b5ae88;color:#e9dfb2;padding:8px;font:24px STSong,SimSun,serif;line-height:1}.brand strong{font:23px STSong,SimSun,serif;letter-spacing:2px}.brand small{display:block;font-size:10px;color:#c1c9b5;letter-spacing:2px;margin-top:6px}.actions{display:flex;gap:10px}.primary{background:#d9c7a2;color:#263d33;padding:10px 17px;border-radius:3px;font-weight:bold}.secondary{border:1px solid #738478;padding:9px 15px;border-radius:3px}nav{display:flex;gap:4px;border-bottom:1px solid var(--rule);padding:0 5%;background:#fbfaf5;overflow:auto}nav button{white-space:nowrap;padding:17px 18px;border-bottom:3px solid transparent;color:#62685b}nav button.active{border-color:var(--green);color:var(--green);font-weight:bold}main{max-width:1450px;margin:auto;padding:31px 5% 70px}.hero{display:grid;grid-template-columns:1.28fr 1fr;min-height:310px;background:#e8e8dd;border:1px solid #d8d9cc;overflow:hidden}.hero-text{padding:42px 40px;background:linear-gradient(110deg,#e7e9dd,#f1efe7)}.eyebrow{font-size:12px;letter-spacing:3px;color:var(--gold);font-weight:bold}.hero h1{font:46px/1.32 STSong,SimSun,serif;margin:15px 0 20px;letter-spacing:3px;color:#304b3e}.hero p{line-height:1.9;color:#63675c;max-width:410px}.hero-art{background:#233a31;position:relative;min-height:250px;display:grid;place-items:center;overflow:hidden}.hero-art img{width:100%;height:100%;object-fit:cover;position:absolute;opacity:.86}.art-caption{position:absolute;bottom:0;left:0;right:0;padding:25px 20px;color:#fff;background:linear-gradient(transparent,#182d25b8)}.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:23px 0 35px;border:1px solid var(--rule);background:#fffdf8}.stat{padding:21px;border-right:1px solid var(--rule);text-align:left}.stat:last-child{border:0}.stat strong{font:39px Georgia,serif;color:var(--green);display:block;line-height:1.2}.stat span{color:var(--muted);font-size:13px}.title-row{display:flex;align-items:end;justify-content:space-between;margin:24px 0 16px;gap:10px}h2{font:29px STSong,SimSun,serif;margin:0;color:var(--green)}.sub{color:var(--muted);margin:8px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fffdf8;border:1px solid var(--rule);padding:21px;text-align:left;min-height:150px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}.card:hover{border-color:#79917e;background:white}.card .tag{font-size:11px;color:var(--gold);font-weight:bold;letter-spacing:1px}.card h3{font:24px STSong,SimSun,serif;margin:0;color:#354b3e}.card p{margin:0;line-height:1.65;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.card img{width:100%;height:165px;object-fit:contain;background:#e5e5db}.filterbar{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap}.filterbar input,.filterbar select{background:#fffdf9;border:1px solid var(--rule);padding:12px 14px;color:var(--ink);border-radius:3px}.filterbar input{flex:1;min-width:200px}.pill{padding:7px 13px;background:#e8ece3;color:var(--green);border-radius:2px}.detail{background:#fffdf8;border:1px solid var(--rule);padding:32px;line-height:1.9}.detail h1{font:36px STSong,SimSun,serif;color:var(--green)}.detail table{border-collapse:collapse;width:100%;margin:18px 0}.detail th,.detail td{padding:11px 15px;border:1px solid var(--rule);text-align:left;vertical-align:top}.detail th{background:#f1f0e9;width:20%}.detail img{max-width:100%;max-height:650px}.detail iframe{width:100%;height:960px;border:1px solid var(--rule)}.manage{border:1px solid var(--rule);background:#fffdf8;padding:30px}.drop{padding:42px 20px;text-align:center;border:2px dashed #a5b0a0;background:#f3f5ed;margin:20px 0}.drop input{max-width:100%}.correction-box{margin-top:24px;padding:22px;border:1px solid var(--rule);background:#f3f4ec}.correction-box h3{margin-top:0;color:var(--green)}.correction-box label{display:grid;gap:4px;margin:12px 0;color:var(--muted)}.correction-box input,.correction-box select,.correction-box textarea{width:100%;padding:10px;border:1px solid var(--rule);background:white;font:inherit;color:var(--ink)}.correction-box textarea{min-height:90px}.correction-box details{margin:12px 0;padding:10px;border-bottom:1px solid var(--rule)} .record-edit-actions{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0 24px}.record-editor textarea,.record-editor input,.record-editor select{width:100%;padding:10px;border:1px solid #9bac98;background:#fff;color:var(--ink);font:inherit;line-height:1.6;resize:vertical}.record-editor textarea{min-height:60px}.record-editor .raw-editor{min-height:500px;font-family:inherit}.record-editor .field-editor{min-height:58px}.record-editor label{display:grid;gap:6px;margin:13px 0}.history-change{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.history-change>div{padding:13px;white-space:pre-wrap;overflow-wrap:anywhere;background:#f3eee8;border:1px solid var(--rule)}.history-change>div+div{background:#e7eee2}.history-change strong{display:block;margin-bottom:8px}.timeline-chart{background:#f5f4ed;padding:22px;border:1px solid var(--rule)}.timeline-ruler{position:relative;height:100px;margin:22px 16px 0}.axis-line{height:2px;position:absolute;top:48px;left:0;right:0;background:#728671}.year-mark{position:absolute;top:56px;transform:translateX(-50%);font-size:11px;color:var(--muted)}.timeline-dot{position:absolute;width:12px;height:12px;top:43px;border:2px solid white;background:#537961;border-radius:50%;transform:translateX(-50%);box-shadow:0 0 0 1px #537961}.timeline-dot:hover{background:#a37b43;transform:translateX(-50%) scale(1.35)}.timeline-entries{position:relative;margin:20px 0 0;padding-left:28px;border-left:2px solid #829480;list-style:none}.timeline-entries li{position:relative;padding:0 10px 22px 5px}.timeline-entries li:before{content:'';position:absolute;left:-35px;top:12px;width:12px;height:12px;border-radius:50%;background:#537961;border:2px solid #fff;box-shadow:0 0 0 1px #537961}.timeline-entry{padding:19px;border:1px solid var(--rule);background:white}.timeline-entry h3{margin:8px 0;color:var(--green);font-size:20px}.timeline-entry .date{font-size:17px;font-weight:bold;color:var(--gold)}.timeline-entry:target,.timeline-entry.highlight{outline:2px solid #a37b43}.timeline-tabs button[aria-pressed=true]{background:var(--green);color:white}.period-ruler{display:flex;justify-content:space-between;position:relative;gap:5px;padding:0 10px 10px;border-bottom:1px solid var(--rule);overflow-x:auto;margin:24px 0 12px}.period-ruler:before{content:'';position:absolute;top:18px;height:2px;left:7%;right:7%;background:#809581}.period-stop{position:relative;display:grid;justify-items:center;align-items:center;gap:5px;flex:1;min-width:76px;font-size:13px}.period-stop strong{color:var(--green);font-size:15px;white-space:nowrap}.period-stop small{color:var(--muted)}.period-point{height:16px;width:16px;border:3px solid #f5f4ed;box-shadow:0 0 0 2px #537961;background:#537961;border-radius:50%;display:block;margin:10px 0}.period-stop:hover .period-point{background:var(--gold);box-shadow:0 0 0 2px var(--gold)}.period-heading{display:flex;align-items:center;gap:12px;margin:0 0 12px}.period-heading h3{font-size:23px;color:var(--green);margin:0}.artifact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.artifact-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:6px;padding:15px;background:#fffdf8;border:1px solid var(--rule);line-height:1.6;color:var(--ink)}.artifact-card:hover{border-color:#79917e;background:white}.artifact-card strong{font-size:17px;color:var(--green)}.artifact-card small,.artifact-card span{font-size:12px;color:var(--muted);white-space:pre-wrap}.artifact-card .artifact-meta{color:var(--gold);font-weight:bold}.artifact-entries li{scroll-margin-top:20px}.artifact-entries li:before{top:10px}@media(max-width:650px){.artifact-grid{grid-template-columns:1fr}}.shape-illustration{margin:16px 0;padding:18px;background:#f4f4eb;border:1px solid var(--rule)}.shape-illustration img{height:340px;max-width:100%;object-fit:contain;background:white;padding:10px}.detail #recordText table img{max-height:300px;max-width:100%;object-fit:contain}.detail #recordText>p>img{width:100%;height:auto;max-height:none}.research-feature{display:grid;grid-template-columns:1fr minmax(180px,34%);gap:22px;background:#fffdf8;border:1px solid var(--rule);padding:22px;margin:20px 0 30px;align-items:center}.research-feature p{color:var(--muted);line-height:1.7}.research-feature img{width:100%;max-height:175px;object-fit:contain;background:#fafafa}.research-feature h2{font-size:25px;margin:8px 0}.comparison-panel{background:#f5f4ed;border:1px solid var(--rule);padding:16px;margin:15px 0}.comparison-toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}.comparison-scroll{overflow:auto;background:white;border:1px solid var(--rule)}.comparison-stage{position:relative;width:100%;min-width:600px}.comparison-stage img{aspect-ratio:1580/792;display:block;width:100%!important;height:auto!important;max-height:none!important;cursor:zoom-in}.comparison-hotspot{position:absolute;top:43%;height:51%;width:7.3%;transform:translateX(-50%);border:2px solid transparent;border-radius:6px;cursor:pointer}.comparison-hotspot:hover,.comparison-hotspot:focus-visible,.comparison-hotspot[aria-pressed=true]{border-color:#334d40;background:#f4f6dc35}.comparison-hotspot[aria-pressed=true]:after{content:"";position:absolute;bottom:0;left:20%;right:20%;height:4px;background:#334d40}.comparison-selector{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.comparison-selector button{border:1px solid var(--rule);background:white;padding:7px 10px;font-size:12px;border-radius:3px}.comparison-selector button[aria-pressed=true]{background:var(--green);color:white}.comparison-details{display:grid;grid-template-columns:minmax(100px,22%) 1fr;gap:20px;padding:17px;background:#fffdf8;border:1px solid var(--rule)}.comparison-details img{height:200px;width:100%;object-fit:contain;background:white;cursor:zoom-in}.comparison-details h3{color:var(--green);margin:0 0 6px}.comparison-details dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:10px 0}.comparison-details dt{color:var(--muted)}.comparison-details dd{margin:0;white-space:pre-wrap}.detail img,.card img,.hero-art img{cursor:zoom-in}.image-viewer{width:min(1200px,95vw);height:min(850px,92vh);padding:0;border:1px solid #455747;background:#242f27;color:white;box-shadow:0 12px 80px #0008;overflow:hidden}.image-viewer::backdrop{background:#142017d9}.viewer-toolbar{display:flex;gap:7px;align-items:center;flex-wrap:wrap;padding:10px 14px;background:#263d33}.viewer-toolbar strong{flex:1;min-width:120px;font-size:14px}.viewer-toolbar button,.viewer-toolbar a{background:#405749;color:white;border:1px solid #829184;padding:8px 10px;border-radius:4px;text-decoration:none}.viewer-stage{position:relative;flex:1;overflow:hidden;touch-action:none;cursor:grab;background:#1a221c;min-height:0}.image-viewer[open]{display:flex;flex-direction:column}.viewer-stage:active{cursor:grabbing}.viewer-stage img{position:absolute;left:50%;top:50%;max-width:none;max-height:none;user-select:none;pointer-events:none;background:white}.viewer-hint{background:#263d33;color:#d1dbd2;padding:8px 14px;font-size:11px}@media(max-width:620px){.research-feature,.comparison-details{grid-template-columns:1fr}.comparison-stage{min-width:580px}} .hero{position:relative;display:flex;align-items:flex-end;min-height:480px;overflow:hidden;isolation:isolate;border:0;border-radius:6px;background:#171712;box-shadow:0 8px 30px #25372914}.hero-art{position:absolute;inset:0;min-height:0;background:url('./cover/main.jpg') center 37%/cover no-repeat;z-index:-2;pointer-events:none}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,17,12,.82) 0%,rgba(15,17,12,.5) 40%,rgba(15,17,12,.05) 80%),linear-gradient(0deg,rgba(12,15,10,.75),transparent 65%);z-index:-1;pointer-events:none}.hero-text{position:relative;display:flex;flex-direction:column;align-items:flex-start;max-width:570px;padding:clamp(30px,5vw,68px);background:none;color:#fffdf6}.hero .eyebrow{color:#d4c6a8;letter-spacing:3px;font-size:12px}.hero h1{font:clamp(42px,5.6vw,76px)/1.18 STSong,SimSun,serif;letter-spacing:.08em;margin:18px 0 15px;color:#fffdf6;text-shadow:0 2px 18px #0006}.hero p{font-size:14px;line-height:1.95;max-width:460px;margin:0 0 25px;color:#eee8da}.hero .primary{background:#e5dac3;color:#263d33;padding:12px 20px;border-radius:2px;letter-spacing:1px}.hero .primary:hover{background:white}@media(max-width:780px){.hero{min-height:440px}.hero-text{padding:30px}.hero-art{background-position:58% 35%}.hero h1{font-size:48px}.hero:before{background:linear-gradient(90deg,#151710bd,transparent 90%),linear-gradient(0deg,#11160fba,transparent 85%)}}@media(max-width:480px){.hero{min-height:410px}.hero h1{font-size:41px}.hero-text{padding:24px}.hero p{font-size:13px}}.collection-view{margin:22px 0 36px}.collection-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;padding-bottom:13px;border-bottom:2px solid var(--green)}.collection-head h2{font:29px/1.4 STSong,SimSun,serif;color:var(--green);margin:0}.collection-head p{max-width:680px;margin:5px 0;font-size:13px}.collection-total{text-align:right;white-space:nowrap;color:var(--green);display:flex;flex-direction:column;align-items:flex-end}.collection-total strong{font:43px Georgia,serif}.collection-total span{font-size:12px;color:var(--muted)}.collection-periods{display:flex;gap:1px;margin:20px 0 22px;border-bottom:1px solid var(--green);overflow-x:auto}.collection-era{flex:1;min-width:75px;border-left:1px solid var(--rule);padding:12px 10px;text-align:left;display:flex;flex-direction:column;gap:2px;background:var(--era-color,#e8e6dc);color:var(--green);border-top:3px solid transparent}.collection-era[aria-pressed=true]{border-top-color:#334d40;background:#334d40;color:#fffdf7}.collection-era strong{font:27px Georgia,serif}.collection-era span{font-size:12px}.collection-filter{margin-bottom:18px}.collection-row{display:grid;grid-template-columns:minmax(145px,21%) minmax(0,1fr);gap:20px;border-top:1px solid #657f6b;padding:18px 0 25px}.collection-owner h3{font:clamp(20px,2.1vw,29px)/1.3 STSong,SimSun,serif;margin:0;color:#304d3f;overflow-wrap:anywhere}.collection-count{display:block;color:var(--gold);font:18px Georgia,serif;margin:6px 0}.collection-owner p{font-size:11px;line-height:1.5;color:var(--muted);margin:9px 0;max-width:160px}.collection-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(126px,1fr));gap:12px;align-items:start}.collection-tile{text-align:left;display:flex;flex-direction:column;padding:0;min-width:0;gap:5px}.qin-placeholder{width:100%;aspect-ratio:1.54;background:var(--era-color);display:grid;align-items:center;justify-items:center;color:#304038;overflow:hidden;transition:background .15s ease;outline:1px solid #8882;outline-offset:-1px;padding:10px}.qin-placeholder strong{font:20px/1.38 STSong,SimSun,serif;text-align:center;overflow-wrap:anywhere}.collection-tile:hover .qin-placeholder,.collection-tile:focus-visible .qin-placeholder{background:#334d40;color:#fff9e9}.qin-caption{display:flex;gap:5px;justify-content:space-between;color:var(--muted);font-size:11px;line-height:1.35;padding:0 1px;flex-wrap:wrap}.collection-list{border-bottom:1px solid #657f6b}@media(max-width:720px){.collection-row{grid-template-columns:1fr;gap:10px}.collection-owner p{max-width:none}.collection-tiles{grid-template-columns:repeat(auto-fill,minmax(108px,1fr))}.collection-head{align-items:flex-start}.collection-head h2{font-size:23px}.qin-placeholder strong{font-size:17px}}.footer{color:var(--muted);border-top:1px solid var(--rule);padding:20px 5%;font-size:12px}.status{font-size:12px;color:#c8cfc2}.notice{padding:10px;background:#eee9d5;color:#735a30;margin:10px 0}.empty{padding:50px;color:var(--muted);text-align:center}.list{display:flex;flex-wrap:wrap;gap:9px}.list button{padding:9px 14px;background:white;border:1px solid var(--rule)}@media(max-width:780px){header{padding:15px;flex-wrap:wrap}.brand strong{font-size:18px}.hero{grid-template-columns:1fr}.hero-text{padding:27px}.hero h1{font-size:35px}.grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:1fr 1fr}.stat{border-bottom:1px solid var(--rule)}main{padding:22px 4%}.detail{padding:15px}}@media(max-width:460px){.grid{grid-template-columns:1fr}}
+</style></head><body><header><div class="brand"><span class="seal">琴</span><div><strong>古琴数字档案与湖南琴学研究</strong><small>GUQIN · DIGITAL RESEARCH ARCHIVE</small></div></div><div class="actions"><button class="secondary" onclick="go('全站搜索')">⌕ 全站搜索</button></div></header><nav id="nav"></nav><main id="main"><div class="empty">正在读取研究资料…</div></main><div class="footer">古琴数字档案与湖南琴学研究　·　<span id="status">正在连接资料库</span></div>
+<script>
+const sections=['首页','古琴数据库','琴人研究','数字图谱','图像档案','文献资料','考证台账'];
+let D={records:[],sources:[],errors:[],corrections:[],revisions:[],timeline:[]}, page='首页', group='', query='', selected='';
+let restoringView={};
+history.scrollRestoration='manual';
+const main=document.getElementById('main');
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const strip=s=>{let x=document.createElement('div');x.innerHTML=s||'';return x.textContent||''};
+const by=(s,g)=>D.records.filter(r=>r.section===s&&(!g||r.group===g));
+function captureView(){
+ const compare=document.querySelector('.comparison-selector [aria-pressed="true"]');
+ return {page,group,query,selected,scroll:window.scrollY,
+   collectionEra:document.querySelector('.collection-era[aria-pressed="true"]')?.dataset.era||'',
+   collectionOwner:document.getElementById('collectionOwner')?.value||'',
+   collectionSearch:document.getElementById('collectionSearch')?.value||'',
+   timelineMode:document.querySelector('[data-timeline][aria-pressed="true"]')?.dataset.timeline||'museum',
+   compareIndex:compare?Number(compare.dataset.compare):0,
+   compareZoom:parseFloat(document.getElementById('comparisonStage')?.style.width||'100')/100,
+   compareScroll:document.querySelector('.comparison-scroll')?.scrollLeft||0};
+}
+function saveCurrentView(){history.replaceState({...history.state,view:captureView()},'',location.href);}
+function navigate(hash,withReturn=false){
+ const next='#'+hash;
+ if(location.hash===next&&withReturn)return;
+ const from=selected?D.records.find(r=>r.id===selected)?.title:page;
+ saveCurrentView();
+ const state={view:{page:withReturn?page:undefined,scroll:0},fromLabel:withReturn?from:null};
+ if(location.hash===next)history.replaceState(state,'',next);
+ else history.pushState(state,'',next);
+ route();render();window.scrollTo(0,0);
+}
+function go(p,g=''){navigate(encodeURIComponent(p)+(g?'~'+encodeURIComponent(g):''));}
+function returnToPrevious(fallback){
+ if(history.state?.fromLabel){saveCurrentView();history.back();}
+ else go(fallback);
+}
+function restoreScroll(){
+ const target=restoringView.scroll||0;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo(0,target)));
+}
+function card(r){let f=r.fields;let image=r.section==='图像档案'&&r.file&&(!Object.keys(f).length)?'<img loading="lazy" src="./file/'+r.file+'" alt="'+e(r.title)+'">':'';return '<button class="card" onclick="openRecord(\''+r.id+'\')">'+image+'<span class="tag">'+e(r.group)+'</span><h3>'+e(r.title)+'</h3><p>'+e(r.description||[f['年代'],f['形制'],f['地区'],f['收藏者 / 递藏'],f['主要出处']].filter(Boolean).join(' · ')||strip(r.body).slice(0,150)||r.source)+'</p></button>'}
+function researchFeature(){
+  const r=D.records.find(x=>x.title==='半箱式琴形制与年代研究');if(!r)return '';
+  return '<section class="research-feature"><div><span class="eyebrow">半箱式琴研究</span><h2>半箱式琴形制与年代研究</h2><p>比较八件出土琴器的形制及年代，查阅《乐书》琴制原文和0.6首尾分割比例的文献依据。</p><button class="primary" onclick="openRecord(\''+r.id+'\')">进入形制与年代交互专题 →</button></div>'+(r.comparison_file?'<img src="./file/'+r.comparison_file+'" alt="半箱式琴形制与年代比较图">':'')+'</section>';
+}
+function initComparison(r){
+  if(!r.comparison_file)return;
+  const original=document.querySelector('#recordText img[alt="形制与年代比较图"]');if(!original)return;
+  const items=[
+    ['海昏侯墓M1:561',14.3],['马王堆M3七弦琴',31.7],['五里牌M3琴',41.7],['郭店M1七弦琴',51.8],
+    ['九连墩M1:852',60.2],['九连墩M1:851',69.3],['曾侯乙墓M1十弦琴',78.2],['郭家庙M86',86.8]
+  ].map(([name,x])=>({name,x,record:D.records.find(item=>item.group==='12件实物'&&item.title===name)}));
+  const panel=document.createElement('section');panel.className='comparison-panel';
+  panel.innerHTML='<div class="comparison-toolbar"><button class="pill" type="button" data-chart-zoom="out">缩小图</button><button class="pill" type="button" data-chart-zoom="in">放大图</button><button class="pill" type="button" data-chart-zoom="reset">适应全图</button><button class="primary" id="comparisonLarge">查看高清大图 / 旋转</button>'+(r.comparison_pdf?'<a class="pill" href="./file/'+r.comparison_pdf+'" target="_blank" rel="noopener">矢量PDF原件 ↗</a>':'')+'</div><div class="comparison-scroll"><div class="comparison-stage" id="comparisonStage"><img src="'+(r.comparison_url||'./file/'+r.comparison_file)+'" alt="半箱式琴形制与年代比较图（首长尾长标注）">'+items.map((item,i)=>'<button type="button" class="comparison-hotspot" data-compare="'+i+'" style="left:'+item.x+'%" aria-label="'+e(item.name)+'" title="'+e(item.name)+'" aria-pressed="false"></button>').join('')+'</div></div><div class="comparison-selector">'+items.map((item,i)=>'<button type="button" data-compare="'+i+'" aria-pressed="false">'+e(item.name)+'</button>').join('')+'</div><div id="comparisonDetails" class="comparison-details"></div>';
+  original.closest('p').replaceWith(panel);
+  let zoom=restoringView.compareZoom||1;
+  panel.querySelector('#comparisonStage').style.width=(100*zoom)+'%';
+  panel.querySelectorAll('[data-chart-zoom]').forEach(button=>button.onclick=()=>{zoom=button.dataset.chartZoom==='reset'?1:Math.max(1,Math.min(3,zoom+(button.dataset.chartZoom==='in'?.5:-.5)));panel.querySelector('#comparisonStage').style.width=(100*zoom)+'%'});
+  panel.querySelector('#comparisonLarge').onclick=()=>showImage(r.comparison_url||'./file/'+r.comparison_file,'半箱式琴形制与年代比较图');
+  function choose(index){
+    const item=items[index],record=item.record; if(!record)return;
+    panel.querySelectorAll('[data-compare]').forEach(btn=>btn.setAttribute('aria-pressed',String(Number(btn.dataset.compare)===index)));
+    const f=record.fields;
+    const rows=['年代','地区','遗址/墓葬编号','弦数','尺寸（厘米）','总长(cm)','首长(cm)','尾长(cm)','出土年份'].filter(key=>f[key]);
+    panel.querySelector('#comparisonDetails').innerHTML=(record.illustration?'<img src="./file/'+record.illustration.file+'" alt="'+e(record.title)+'形制线图">':'<div></div>')+'<div><h3>'+e(record.title)+'</h3><dl>'+rows.map(k=>'<dt>'+e(k)+'</dt><dd>'+e(f[k])+'</dd>').join('')+'</dl><button class="primary" onclick="openRecord(\''+record.id+'\')">查看琴器完整档案 →</button></div>';
+  }
+  panel.querySelectorAll('[data-compare]').forEach(btn=>btn.onclick=()=>choose(Number(btn.dataset.compare)));
+  choose(restoringView.compareIndex||0);
+  if(restoringView.compareScroll)panel.querySelector('.comparison-scroll').scrollLeft=restoringView.compareScroll;
+}
+let viewer=null;
+function showImage(src,title){
+  if(!viewer){
+    viewer=document.createElement('dialog');viewer.className='image-viewer';viewer.innerHTML='<div class="viewer-toolbar"><strong id="viewerTitle"></strong><button type="button" data-image-action="out">− 缩小</button><button type="button" data-image-action="in">＋ 放大</button><button type="button" data-image-action="left">↶ 左旋</button><button type="button" data-image-action="right">↷ 右旋</button><button type="button" data-image-action="reset">复位</button><a id="viewerDownload" download>下载图像</a><button type="button" data-image-action="close">关闭 ×</button></div><div class="viewer-stage"><img alt=""></div><div class="viewer-hint">滚轮缩放 · 按住鼠标拖动平移 · 旋转90° · Esc关闭</div>';document.body.append(viewer);
+    const stage=viewer.querySelector('.viewer-stage'),img=stage.querySelector('img');
+    let factor=1,angle=0,x=0,y=0,drag=null;
+    function paint(){if(!img.naturalWidth)return;const rotated=Math.abs(angle%180)===90;const w=img.naturalWidth,h=img.naturalHeight;const fit=Math.min((stage.clientWidth-32)/(rotated?h:w),(stage.clientHeight-32)/(rotated?w:h));img.style.width=w*fit+'px';img.style.height=h*fit+'px';img.style.transform='translate(-50%,-50%) translate('+x+'px,'+y+'px) rotate('+angle+'deg) scale('+factor+')';}
+    function reset(){factor=1;angle=0;x=y=0;paint();}
+    viewer.reset=reset;viewer.paint=paint;
+    viewer.querySelectorAll('[data-image-action]').forEach(btn=>btn.onclick=()=>{switch(btn.dataset.imageAction){case 'in':factor=Math.min(8,factor*1.25);break;case 'out':factor=Math.max(.25,factor/1.25);break;case 'left':angle-=90;break;case 'right':angle+=90;break;case 'reset':reset();return;case 'close':viewer.close();return;}paint();});
+    stage.addEventListener('wheel',event=>{event.preventDefault();factor=Math.max(.25,Math.min(8,factor*(event.deltaY>0?.87:1.15)));paint()},{passive:false});
+    stage.addEventListener('pointerdown',event=>{if(event.button!==0)return;drag={id:event.pointerId,x:event.clientX,y:event.clientY,beginX:x,beginY:y};stage.setPointerCapture(event.pointerId)});
+    stage.addEventListener('pointermove',event=>{if(drag?.id===event.pointerId){x=drag.beginX+event.clientX-drag.x;y=drag.beginY+event.clientY-drag.y;paint()}});
+    function end(event){if(drag?.id===event.pointerId)drag=null;}
+    stage.addEventListener('pointerup',end);stage.addEventListener('pointercancel',end);
+    img.onload=paint;new ResizeObserver(paint).observe(stage);
+  }
+  viewer.querySelector('#viewerTitle').textContent=title||'图像预览';
+  viewer.querySelector('#viewerDownload').href=src+(src.includes('?')?'&':'?')+'download=1';
+  const img=viewer.querySelector('.viewer-stage img');img.alt=title||'图像';img.src=src;
+  if(!viewer.open)viewer.showModal();viewer.reset();
+}
+main.addEventListener('click',event=>{
+  const img=event.target.closest('img');
+  if(img&&(img.getAttribute('src')?.startsWith('./file/')||img.getAttribute('src')==='./comparison.svg')){event.preventDefault();event.stopPropagation();showImage(img.getAttribute('src'),img.alt);return;}
+  const a=event.target.closest('a[href^="./file/"]');
+  if(a){const file=a.getAttribute('href').split('./file/')[1].split(/[?#]/)[0];const record=D.records.find(x=>x.section==='图像档案'&&x.file===file);if(record){event.preventDefault();event.stopPropagation();showImage('./file/'+file,record.title);}}
+},true);
+function revisionList(items){
+  if(!items.length)return '<p class="sub">暂无修改历史</p>';
+  return items.map(c=>'<details><summary>'+e(c.title)+' · '+e(c.submitted)+' · '+c.changes.length+' 项修改</summary><p class="sub">修改依据 · '+e(c.evidence)+'<br>出处 · '+e(c.citation)+'</p>'+c.changes.map(ch=>'<h4>'+e(ch.key==='raw'?'原文':ch.key==='title'?'标题':ch.key.replace('field:',''))+'</h4><div class="history-change"><div><strong>修改前</strong>'+e(ch.before)+'</div><div><strong>修改后</strong>'+e(ch.after)+'</div></div>').join('')+'<button class="pill" onclick="openRecord(\''+c.record_id+'\')">查看当前档案</button></details>').join('');
+}
+function historyPanel(r){
+  return '<section class="correction-box" id="revisionHistory"><h3>修改历史</h3><div>'+revisionList((D.revisions||[]).filter(c=>c.record_id===r.id))+'</div></section>';
+}
+function recordText(r){
+  const fields=Object.entries(r.fields);
+  const illustration=r.illustration?'<section class="shape-illustration"><h3>半箱式琴形制线图</h3><a href="./file/'+r.illustration.file+'" target="_blank" rel="noopener"><img src="./file/'+r.illustration.file+'" alt="'+e(r.illustration.title)+'"></a><p class="sub">图像来源 · 本次提供的复原线图</p></section>':'';
+  const table=fields.length?'<table>'+fields.map(([k,v])=>'<tr><th>'+e(k)+'</th><td style="white-space:pre-wrap">'+e(v||'—')+'</td></tr>').join('')+'</table>':'';return '<div id="recordText">'+(r.section==='琴人研究'?r.body+(table?'<details class="correction-box"><summary>人物关系资料（展开查看）</summary>'+table+'</details>':''):illustration+table+r.body)+'</div>';
+}
+function startEdit(editRelations=false){
+ const r=D.records.find(x=>x.id===selected);if(!r)return;
+ const form=document.createElement('form');form.id='revisionForm';form.className='record-editor';
+ const original=Object.keys(r.fields);
+ let bodyEdit=r.raw!=null?'<label>原文（可直接修改，保留 Markdown 格式）<textarea name="raw" class="raw-editor">'+e(r.raw)+'</textarea></label>':'';
+ form.innerHTML=(r.group.includes('主表')?'':'<label>档案标题<input name="title" value="'+e(r.title)+'" required></label>')+(r.section==='琴人研究'?bodyEdit:'')+(r.section==='琴人研究'&&original.length?'<details class="correction-box" '+(editRelations?'open':'')+'><summary>人物关系资料（展开修改）</summary>':'')+(original.length?'<table>'+original.map(k=>'<tr><th>'+e(k)+'</th><td>'+(k.startsWith('关系 ')&&k.endsWith(' · 类别')?'<select name="'+e('field:'+k)+'">'+['家族','师承','交游','琴社'].map(t=>'<option '+(r.fields[k]===t?'selected':'')+'>'+t+'</option>').join('')+'</select>':'<textarea class="field-editor" name="'+e('field:'+k)+'">'+e(r.fields[k])+'</textarea>')+'</td></tr>').join('')+'</table>':'')+(r.section==='琴人研究'&&original.length?'</details>':'')+(r.section!=='琴人研究'?bodyEdit:'')+'<section class="correction-box"><h3>修改说明</h3><label>修改依据<textarea name="evidence" required placeholder="填写支持此次修改的证据或理由"></textarea></label><label>出处<textarea name="citation" required placeholder="文献名称、页码、实物编号或链接"></textarea></label><div class="record-edit-actions"><button class="primary" type="submit">保存修改</button><button type="button" class="pill" id="cancelEdit">取消</button></div><p id="revisionResult" role="status"></p></section>';
+ document.getElementById('recordText').replaceChildren(form);
+ const revise=document.getElementById('editRecordBtn');if(revise)revise.disabled=true;
+ document.getElementById('cancelEdit').onclick=()=>render();
+ form.onsubmit=async ev=>{
+   ev.preventDefault();const out=document.getElementById('revisionResult');out.textContent='正在保存…';
+   const values=Object.fromEntries(new FormData(form));
+   const {evidence,citation,...changes}=values;
+   try{
+     const res=await fetch('/api/revisions',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({record_id:r.id,version:r.version,changes,evidence,citation})});
+     const result=await res.json();if(!res.ok)throw Error(result.error);
+     D=result;render();const msg=document.createElement('div');msg.className='notice';msg.textContent='修改已保存，当前档案已更新，历史编号 '+result.id;document.getElementById('recordText').before(msg);
+   }catch(err){out.textContent='保存失败：'+err.message;}
+ };
+ document.getElementById('recordText').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function openPersonCorrection(name){
+ const r=D.records.find(x=>x.section==='琴人研究'&&(x.title===name||x.source.endsWith('\\'+name+'.md')));
+ if(r){openRecord(r.id);setTimeout(()=>startEdit(true),120);}
+ else {go('琴人研究');alert('尚无该人物的独立档案，请从琴人研究选择相关人物。');}
+}
+function collectionAnchor(record){
+  const f=record.fields,source=String(f['收藏者 / 递藏']||'').split('\n')[0].trim();
+  if(!source||source==='待考')return '旧藏来源待考';
+  if(source.startsWith('湖南博物院')&&String(f['流传经历']).includes('出土'))return '考古出土 · 湖南博物院';
+  if(source.includes('邱方岳跋')&&String(f['流传经历']).includes('邱方岳所得'))return '邱方岳';
+  return source.replace(/(?:旧藏|藏琴)$/,'');
+}
+function collectionPeriod(date){
+  const matches=['西汉','唐','宋','元','明','清','民国'].filter(era=>date.includes(era)).sort((a,b)=>date.indexOf(a)-date.indexOf(b));
+  return matches[0]||date||'年代待考';
+}
+function collectionView(){
+  return '<section class="collection-view"><div class="collection-head"><div><h2>湖南博物院馆藏古琴 · 递藏来源</h2><p class="sub">以收藏家、收藏机构或考古入藏单位为锚点，汇集53张馆藏琴的流传档案。</p></div><div id="collectionTotal" class="collection-total"></div></div><div class="collection-periods" id="collectionPeriods" aria-label="年代筛选"></div><div class="filterbar collection-filter"><input id="collectionSearch" placeholder="检索收藏家、机构、琴名或流传线索…"><select id="collectionOwner" aria-label="收藏来源筛选"><option value="">全部收藏来源</option></select><button class="pill" id="collectionReset">清除筛选</button></div><div class="collection-list" id="collectionList"></div></section>';
+}
+function bindCollection(){
+  const output=document.getElementById('collectionList');if(!output)return;
+  const records=by('古琴数据库','1 主表·53琴核实').map(r=>({record:r,anchor:collectionAnchor(r),period:collectionPeriod(r.fields['年代']||'')}));
+  const order=['西汉','唐','宋','元','明','清','民国'];
+  const colors={'西汉':'#c8d3bc','唐':'#d8c8a9','宋':'#b9c8bc','元':'#d4d8c3','明':'#c9bfae','清':'#dfe3d1','民国':'#b5bcb1','年代待考':'#dedbd2'};
+  const countBy=(items,key)=>items.reduce((out,item)=>(out.set(item[key],(out.get(item[key])||0)+1),out),new Map());
+  const eraCounts=countBy(records,'period'),ownerCounts=countBy(records,'anchor');
+  const periods=[...eraCounts.keys()].sort((a,b)=>(order.includes(a)?order.indexOf(a):99)-(order.includes(b)?order.indexOf(b):99));
+  const owners=[...ownerCounts.keys()].sort((a,b)=>(a==='旧藏来源待考'?1:0)-(b==='旧藏来源待考'?1:0)||ownerCounts.get(b)-ownerCounts.get(a)||a.localeCompare(b,'zh-CN'));
+  const select=document.getElementById('collectionOwner'),search=document.getElementById('collectionSearch');
+  select.innerHTML='<option value="">全部收藏来源</option>'+owners.map(name=>'<option value="'+e(name)+'">'+e(name)+' · '+ownerCounts.get(name)+'张</option>').join('');
+  let era=restoringView.collectionEra||'';
+  select.value=restoringView.collectionOwner||'';search.value=restoringView.collectionSearch||'';
+  function renderRows(){
+    const q=search.value.trim().toLowerCase(),owner=select.value;
+    const filtered=records.filter(item=>(!era||item.period===era)&&(!owner||item.anchor===owner)&&(!q||[item.anchor,item.record.title,JSON.stringify(item.record.fields)].join(' ').toLowerCase().includes(q)));
+    document.getElementById('collectionTotal').innerHTML='<strong>'+filtered.length+'</strong><span>张琴 · '+new Set(filtered.map(item=>item.anchor)).size+' 个来源</span>';
+    document.getElementById('collectionPeriods').innerHTML='<button class="collection-era" data-era="" aria-pressed="'+String(!era)+'"><span>全部年代</span><strong>'+records.length+'</strong></button>'+periods.map(period=>'<button class="collection-era" data-era="'+e(period)+'" aria-pressed="'+String(era===period)+'" style="--era-color:'+e(colors[period]||'#dedbd2')+'"><span>'+e(period)+'</span><strong>'+eraCounts.get(period)+'</strong></button>').join('');
+    document.querySelectorAll('.collection-era').forEach(button=>button.onclick=()=>{era=era===button.dataset.era?'':button.dataset.era;renderRows()});
+    const groups=new Map();
+    for(const item of filtered){if(!groups.has(item.anchor))groups.set(item.anchor,[]);groups.get(item.anchor).push(item);}
+    const rows=owners.filter(name=>groups.has(name)).map(name=>{
+      const items=groups.get(name).sort((a,b)=>(order.includes(a.period)?order.indexOf(a.period):99)-(order.includes(b.period)?order.indexOf(b.period):99)||Number(a.record.fields['序号'])-Number(b.record.fields['序号']));
+      return '<section class="collection-row"><div class="collection-owner"><h3>'+e(name)+'</h3><span class="collection-count">'+items.length+' 张琴</span><p>'+e(name==='旧藏来源待考'?'旧藏来源尚待文献考证':name==='考古出土 · 湖南博物院'?'考古出土及馆藏记录':name==='邱方岳'?'据流传经历所记取得、修治':'馆藏核对表所载收藏来源')+'</p></div><div class="collection-tiles">'+items.map(({record:r,period})=>{const f=r.fields;return '<button class="collection-tile" onclick="openRecord(\''+r.id+'\')" title="'+e(r.title)+'"><div class="qin-placeholder" style="--era-color:'+e(colors[period]||'#dedbd2')+'"><strong>'+e(f['琴名']||'琴名待考')+'</strong></div><div class="qin-caption"><span>序号 '+e(f['序号'])+'</span><span>'+e(f['年代']||'年代待考')+'</span></div></button>'}).join('')+'</div></section>';
+    });
+    output.innerHTML=rows.length?rows.join(''):'<p class="empty">未找到符合筛选条件的琴器。</p>';
+  }
+  search.oninput=renderRows;select.onchange=renderRows;
+  document.getElementById('collectionReset').onclick=()=>{search.value='';select.value='';era='';renderRows();};
+  renderRows();
+}
+function timelineView(){
+ const museum=by('古琴数据库','1 主表·53琴核实').length;
+ const half=by('古琴数据库','12件实物').length;
+ return '<div class="timeline-chart"><h2>古琴器物年代时间轴</h2><div class="record-edit-actions timeline-tabs"><button class="pill" data-timeline="museum" aria-pressed="true">湖南博物院馆藏古琴 · '+museum+' 张</button><button class="pill" data-timeline="half" aria-pressed="false">全国半箱式琴 · '+half+' 件</button></div><div id="artifactTimeline"></div></div>';
+}
+function bindTimeline(){
+ const output=document.getElementById('artifactTimeline');if(!output)return;
+ const tabs=[...document.querySelectorAll('[data-timeline]')];
+ const museumPeriods=['西汉','唐','宋','元','明','清','民国'];
+ const halfPeriods=['春秋早期','春秋中期','春秋晚期','战国早期','战国中期','战国晚期','西汉早期','西汉中期','西汉中晚期','西汉晚期'];
+ function museumPeriod(date){
+   const known=museumPeriods.filter(period=>date.includes(period)).sort((a,b)=>date.indexOf(a)-date.indexOf(b))[0];
+   return known||date||'年代待考';
+ }
+ function dateYear(r){
+   const conclusion=r.fields['断代结论']||'';
+   // Only use a specific year for ordering where the recorded conclusion dates the instrument.
+   if(/重修|题铭|题刻.*琴体|琴体本身|一说|存疑|待考/.test(conclusion))return null;
+   const m=conclusion.match(/(?:^|[^0-9])([1-9][0-9]{2,3})(?![0-9])/);
+   return m?Number(m[1]):null;
+ }
+ function display(mode){
+   tabs.forEach(tab=>tab.setAttribute('aria-pressed',String(tab.dataset.timeline===mode)));
+   const museum=mode==='museum';
+   const records=by('古琴数据库',museum?'1 主表·53琴核实':'12件实物');
+   const periods=museum?museumPeriods:halfPeriods;
+   const groups=new Map();
+   for(const r of records){
+     const original=r.fields['年代']||'年代待考';
+     const period=museum?museumPeriod(original):original;
+     if(!groups.has(period))groups.set(period,[]);
+     groups.get(period).push(r);
+   }
+   const rank=period=>periods.includes(period)?periods.indexOf(period):periods.length;
+   const ordered=[...groups.entries()].sort((a,b)=>rank(a[0])-rank(b[0]));
+   for(const [,list] of ordered)if(museum)list.sort((a,b)=>(dateYear(a)??Infinity)-(dateYear(b)??Infinity)||Number(a.fields['序号']||0)-Number(b.fields['序号']||0));
+   let heading=museum?'湖南博物院馆藏古琴年代轴':'全国半箱式琴出土实物年代轴';
+   const description=museum?'按朝代与可考纪年排列，显示原表断代结论、著录纪年及异说。':'按考古年代从春秋、战国至西汉排列，保留遗址与墓葬编号及出土年份。';
+   output.innerHTML='<div class="title-row"><div><h3 style="font-size:23px;color:var(--green);margin:0">'+heading+'</h3><p class="sub">'+description+'</p></div><span class="pill">'+records.length+(museum?' 张':' 件')+'实物档案</span></div><div class="period-ruler" aria-label="器物年代轴">'+ordered.map(([period,list],i)=>'<button class="period-stop" onclick="jumpPeriod('+i+')"><span class="period-point"></span><strong>'+e(period)+'</strong><small>'+list.length+(museum?' 张':' 件')+'</small></button>').join('')+'</div><p class="sub">年代区段按历史先后排列。点击区段跳转，点击琴器查看完整档案。</p><ol class="timeline-entries artifact-entries">'+ordered.map(([period,list],i)=>'<li id="period-'+i+'"><div class="period-heading"><h3>'+e(period)+'</h3><span class="pill">'+list.length+(museum?' 张':' 件')+'</span></div><div class="artifact-grid">'+list.map(r=>{let f=r.fields;let year=dateYear(r);return '<button class="artifact-card" onclick="openRecord(\''+r.id+'\')"><span class="artifact-meta">'+e(f['年代']||'年代待考')+(museum&&year?' · '+year+'年':'')+'</span><strong>'+e(museum?(f['序号']+' · '+(f['琴名']||'琴名待考')):((f['序号']?f['序号']+' · ':'')+r.title))+'</strong>'+(museum?'<span>'+e(f['断代结论']||f['著录纪年']||'年代待考')+'</span>'+(f['著录纪年']&&f['著录纪年']!==f['断代结论']?'<small>著录纪年 · '+e(f['著录纪年'])+'</small>':''):'<span>'+e(f['地区']||'')+' · '+e(f['弦数']||'')+'</span><small>出土年份 · '+e(f['出土年份']||'待核')+'</small>')+'</button>'}).join('')+'</div></li>').join('')+'</ol>';
+   if(!museum){const research=D.records.find(r=>r.title==='半箱式琴形制与年代研究');if(research){const button=document.createElement('button');button.className='pill';button.textContent='半箱式琴形制与年代研究 →';button.onclick=()=>openRecord(research.id);output.querySelector('.title-row').after(button);}}
+ }
+ tabs.forEach(tab=>tab.onclick=()=>display(tab.dataset.timeline));
+ display(restoringView.timelineMode==='half'?'half':'museum');
+}
+function jumpPeriod(i){const el=document.getElementById('period-'+i);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
+function showHistory(){document.getElementById('revisionHistory')?.scrollIntoView({behavior:'smooth'})}
+function openRecord(id){navigate('record='+id,true)}
+function render(){document.getElementById('nav').innerHTML=sections.map(s=>'<button class="'+(page===s?'active':'')+'" onclick="go(\''+s+'\')">'+s+'</button>').join('');
+document.getElementById('status').textContent='资料库 · '+D.records.length+' 条记录 · '+D.updated;
+if(selected){let r=D.records.find(x=>x.id===selected);if(!r){main.innerHTML='<div class="empty">记录不存在</div>';return}
+let image=r.section==='图像档案'&&r.file&&!Object.keys(r.fields).length;let visual=r.section==='数字图谱'&&r.source.endsWith('.html');let original=r.group==='资料原件';let ext=r.source.split('.').pop().toLowerCase();
+let editable=false;let timeline=r.title==='古琴年代时间轴';let collection=r.title==='藏琴流传';
+let related=D.records.filter(x=>x.id!==r.id&&(x.title.replace(/琴$/,'')===r.title.replace(/琴$/,'')||strip(r.body).includes(x.title))).slice(0,20);
+main.innerHTML='<button class="pill" onclick="returnToPrevious(\''+e(r.section)+'\')">← 返回'+e(history.state?.fromLabel||r.section)+'</button><article class="detail"><span class="eyebrow">'+e(r.group)+'</span><h1>'+e(r.title)+'</h1><p class="sub">资料来源 · '+e(r.source)+'</p>'+(editable?'<div class="record-edit-actions"><button class="primary" id="editRecordBtn" onclick="startEdit()">✎ 修正</button><button class="pill" onclick="showHistory()">修改历史 ('+(D.revisions||[]).filter(c=>c.record_id===r.id).length+')</button></div>':'')+(image?'<img src="./file/'+r.file+'">':'')+(visual?'<p><a class="pill" href="./file/'+r.file+'" target="_blank" rel="noopener">全屏查看 ↗</a></p><iframe class="visual-frame" title="'+e(r.title)+'" sandbox="allow-scripts" src="./file/'+r.file+'"></iframe>':'')+(original&&['pdf','xlsx','html'].includes(ext)?'<p><a class="pill" href="'+(ext==='xlsx'?'./preview/'+r.file.replace(/\.xlsx$/,'.html'):'./file/'+r.file)+'" target="_blank" rel="noopener">打开原件 ↗</a></p><iframe title="原件预览" '+(ext==='html'?'sandbox="allow-scripts" ':'')+'src="'+(ext==='xlsx'?'./preview/'+r.file.replace(/\.xlsx$/,'.html'):'./file/'+r.file)+'"></iframe>':'')+(timeline?timelineView():collection?collectionView():recordText(r))+(r.file?'<p><a href="./file/'+r.file+'?download=1">下载资料原件 ↗</a></p>':'')+(related.length?'<h3>关联档案</h3><div class="list">'+related.map(x=>'<button onclick="openRecord(\''+x.id+'\')">'+e(x.title)+'</button>').join('')+'</div>':'')+(['琴人研究','古琴数据库'].includes(r.section)?historyPanel(r):'')+'</article>';if(timeline)bindTimeline();if(collection)bindCollection();if(r.comparison_file)initComparison(r);return}
+if(page==='首页'){
+let featured=by('古琴数据库','1 主表·53琴核实').slice(0,6);
+let nums=[['1 主表·53琴核实','湖南博物院馆藏古琴',by('古琴数据库','1 主表·53琴核实').length,'古琴数据库'],['12件实物','全国半箱式琴出土实物',by('古琴数据库','12件实物').length,'古琴数据库'],['人物','人物档案',by('琴人研究').filter(r=>r.title!=='人物索引').length,'琴人研究'],['','李氏藏琴研究档案',by('古琴数据库').filter(r=>/^0[1-4] /.test(r.group)).length,'古琴数据库']];
+main.innerHTML='<div class="hero"><div class="hero-text"><span class="eyebrow">湖南琴学 · 器物与文献</span><h1>琴史有迹<br>弦音有据</h1><p>汇集古琴实物、琴人交游、历史文献与考证材料，探索古琴的形制演变、递藏历史与湖南琴学传承。</p><button class="primary" onclick="go(\'古琴数据库\')">浏览古琴档案 →</button></div><div class="hero-art" aria-hidden="true"></div></div><div class="stats">'+nums.map(([g,label,n,s])=>'<button class="stat" onclick="go(\''+s+'\',\''+g+'\')"><strong>'+n+'</strong><span>'+label+'　→</span></button>').join('')+'</div>'+researchFeature()+'<div class="title-row"><div><h2>馆藏古琴</h2><p class="sub">湖南博物院 · 逐琴核实档案</p></div><button class="pill" onclick="go(\'古琴数据库\',\'1 主表·53琴核实\')">查看全部 →</button></div><div class="grid">'+featured.map(card).join('')+'</div><div class="title-row"><h2>数字图谱</h2></div><div class="grid">'+by('数字图谱').filter(r=>['古琴年代时间轴','藏琴流传','李伯仁人物关系网','李伯仁地理轨迹'].includes(r.title)).map(card).join('')+'</div>';return}
+if(false){main.innerHTML='<h2>资料管理</h2><p class="sub">上传研究文件，更新档案数据库。Obsidian 笔记会自动读取最新内容。</p><div class="manage"><h3>上传新资料</h3><form id="upload"><div class="drop"><p>选择一个或多个文件</p><input name="files" type="file" multiple required accept=".xlsx,.md,.pdf,.docx,.txt,.csv,.png,.jpg,.jpeg,.webp,.gif,.html"><p class="sub">支持 Excel、Markdown、PDF、Word、文本及图像</p></div><button class="primary">上传并更新</button></form><div id="uploadResult"></div><hr><h3>Obsidian 同步</h3><p>当前资料库：李伯仁与湖南琴人研究</p><button class="pill" onclick="refresh(true)">立即同步</button><h3>已导入文件</h3><ul>'+D.sources.map(s=>'<li>'+e(s)+'</li>').join('')+'</ul>'+D.errors.map(x=>'<div class="notice">'+e(x)+'</div>').join('')+'</div>';document.getElementById('upload').onsubmit=async ev=>{ev.preventDefault();let el=document.getElementById('uploadResult');el.textContent='正在解析文件…';try{let r=await fetch('/api/upload',{method:'POST',body:new FormData(ev.target)});D=await r.json();render();document.getElementById('uploadResult').innerHTML='<div class="notice">'+e('已导入 '+D.accepted.length+' 个文件。'+D.errors.join('；'))+'</div>'}catch(err){el.textContent='上传失败：'+err.message}};return}
+let all=page==='全站搜索'?D.records:by(page);if(page==='文献资料')all.sort((a,b)=>Number(b.group==='资料原件')-Number(a.group==='资料原件'));let groups=[...new Set(all.map(r=>r.group))];main.innerHTML='<div class="title-row"><div><span class="eyebrow">研究档案</span><h2>'+e(page)+'</h2><p class="sub">浏览资料并查看证据来源</p></div></div><div class="filterbar"><input id="q" placeholder="检索琴名、人物、年代、文献或关键词…" value="'+e(query)+'"><select id="group"><option value="">全部分类</option>'+groups.map(g=>'<option '+(g===group?'selected':'')+' value="'+e(g)+'">'+e(g)+'</option>').join('')+'</select><span id="count" class="pill"></span></div><div class="grid" id="items"></div>';
+if(page==='古琴数据库')document.querySelector('.filterbar').insertAdjacentHTML('beforebegin',researchFeature());
+function filter(){let v=document.getElementById('q').value;query=v;group=document.getElementById('group').value;let list=all.filter(r=>(!group||r.group===group)&&(!v||[r.title,r.source,r.group,JSON.stringify(r.fields),strip(r.body)].join(' ').toLowerCase().includes(v.toLowerCase())));document.getElementById('count').textContent=list.length+' 条档案';document.getElementById('items').innerHTML=list.length?list.map(card).join(''):'<div class="empty">未找到相关档案</div>'}
+if(page==='考证台账'){let box=document.createElement('section');box.className='correction-box';box.innerHTML='<h3>档案修改历史（'+(D.revisions||[]).length+'）</h3>'+revisionList(D.revisions||[]);main.insertBefore(box,document.getElementById('items'));}document.getElementById('q').oninput=filter;document.getElementById('group').onchange=filter;filter()}
+function route(){
+ restoringView=history.state?.view||{};
+ const hash=decodeURIComponent(location.hash.slice(1));
+ if(hash.startsWith('correct=')){page='琴人研究';selected='';group='';query='';return;}
+ if(hash.startsWith('record=')){selected=hash.slice(7);page=restoringView.page||D.records.find(r=>r.id===selected)?.section||'首页';return;}
+ if(hash.startsWith('search=')){page='全站搜索';query=restoringView.query??hash.slice(7);group=restoringView.group||'';selected='';return;}
+ const [p,g]=hash.split('~');page=sections.includes(p)||p==='全站搜索'?p:'首页';group=restoringView.group??g??'';query=restoringView.query||'';selected='';
+}
+let pendingRoute=0;
+function scheduleRoute(){
+ if(pendingRoute)cancelAnimationFrame(pendingRoute);
+ pendingRoute=requestAnimationFrame(()=>{pendingRoute=0;route();render();restoreScroll();});
+}
+main.addEventListener('click',event=>{
+ const a=event.target.closest('a[href^="#search="]');
+ if(a){event.preventDefault();navigate(a.getAttribute('href').slice(1),true);}
+});
+async function refresh(show=false){try{let next=await(await fetch('./catalog.json')).json();D=next;route();render();restoreScroll();if(decodeURIComponent(location.hash.slice(1)).startsWith('correct='))openPersonCorrection(decodeURIComponent(location.hash.slice(9)));if(show)alert('已同步最新资料，共 '+D.records.length+' 条档案')}catch(err){main.innerHTML='<div class="empty">资料读取失败：'+e(err.message)+'</div>'}}
+window.addEventListener('message',event=>{const frame=document.querySelector('.visual-frame');if(frame&&event.source===frame.contentWindow&&event.data?.kind==='person-correction'){openPersonCorrection(event.data.name);return}if(frame&&event.source===frame.contentWindow&&event.data?.kind==='visual-height'&&Number.isFinite(event.data.height)){frame.style.height=Math.max(680,Math.min(20000,event.data.height+8))+'px'}});window.addEventListener('popstate',scheduleRoute);window.addEventListener('hashchange',scheduleRoute);route();refresh();
+</script></body></html>
