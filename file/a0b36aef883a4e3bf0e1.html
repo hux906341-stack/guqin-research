@@ -38,8 +38,19 @@ footer{font-size:12px;color:var(--muted)}a{color:#356058}#tag{color:var(--route)
 .legend span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .legend-dot{display:inline-block;width:9px;height:9px;border:1.5px solid #38615a;border-radius:50%;background:var(--card)}
 .legend-solid{border-color:#748684;background:#748684}
+#player{display:flex;align-items:center;gap:12px;margin:0 0 12px;flex-wrap:wrap}
+#player button,#player select{font:inherit;border-radius:7px;padding:7px 12px;cursor:pointer}
+#play{background:#24564c;color:white;border:0;min-width:92px}
+#speed{border:1px solid var(--rule);background:var(--card);color:var(--text)}
+#now{font-weight:bold;color:#78401e}
+#progress{accent-color:#996332;flex:1;min-width:90px;height:7px}
+.pin[data-selected] .pin-mark{animation:pulse 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{transform:scale(1)}35%{transform:scale(1.48)}}
+@media(prefers-reduced-motion:reduce){.pin[data-selected] .pin-mark{animation:none}}
+@media(max-width:620px){#now{order:3;width:100%}#player{gap:7px}}
 </style></head><body><main>
 <header><h1>李伯仁的历史足迹</h1><p class="summary" id="summary"></p></header>
+<div id="player"><button id="play">▶ 播放</button><strong id="now"></strong><progress id="progress" aria-label="年代播放进度"></progress><select id="speed" aria-label="每条停留时间"><option value="8000">慢速 · 8秒</option><option value="5000" selected>常速 · 5秒</option><option value="2500">快速 · 2.5秒</option></select></div>
 <div class="layout">
   <div class="map-wrap">
     <svg class="map" id="map" viewBox="0 0 630 450" aria-label="李伯仁地理轨迹地图">
@@ -138,7 +149,39 @@ footer{font-size:12px;color:var(--muted)}a{color:#356058}#tag{color:var(--route)
   eventSelect.addEventListener('change',()=>showEvent(Number(eventSelect.value)));
   const detail=el('detail'),list=el('location-events');
   let activeIndex=0,box={x:0,y:0,w:width,h:height},drag=null,moved=false;
+  const play=el('play'),speed=el('speed'),progress=el('progress');
+  const dated=events.map((_,i)=>i).filter(i=>events[i][1]!=='年代待考');
+  progress.max=dated.length;
+  let running=false,timer,frame;
+  function pause(){
+    running=false;clearTimeout(timer);play.textContent='▶ 播放';
+  }
+  function schedule(){
+    clearTimeout(timer);
+    const next=dated[dated.indexOf(activeIndex)+1];
+    if(next===undefined){pause();play.textContent='↻ 重播';return}
+    timer=setTimeout(()=>{showEvent(next);schedule()},Number(speed.value));
+  }
+  play.onclick=()=>{
+    if(running){pause();return}
+    running=true;play.textContent='Ⅱ 暂停';
+    showEvent(!dated.includes(activeIndex)||activeIndex===dated.at(-1)?dated[0]:activeIndex);
+    schedule();
+  };
+  speed.onchange=()=>{if(running)schedule()};
+  function interrupt(){pause();cancelAnimationFrame(frame)}
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)interrupt()});
+  map.addEventListener('pointerdown',interrupt);
+  map.addEventListener('wheel',interrupt,{passive:true});
+  document.addEventListener('click',ev=>{
+    if(ev.target.closest('.controls,.nav,.pin,.event'))interrupt()
+  },true);
+  for(const select of [year,eventSelect])select.addEventListener('change',interrupt,true);
   function marks(place){
+    progress.value=dated.indexOf(activeIndex)+1;
+    progress.hidden=!progress.value;
+    el('now').textContent=events[activeIndex][1]+' · '+place;
+    detail.parentElement.scrollTop=0;
     pinNodes.forEach((pin,i)=>pin.toggleAttribute('data-selected',places[i][0]===place));
     const key=yearKey(events[activeIndex][1]);
     year.value=key;
@@ -185,8 +228,18 @@ footer{font-size:12px;color:var(--muted)}a{color:#356058}#tag{color:var(--route)
     const [x,y]=byName.get(place).position;
     const span=place==='东京'||place==='横须贺'?120:175;
     const h=span*height/width;
-    box={x:x-span/2,y:y-h/2,w:span,h};
-    view();
+    cancelAnimationFrame(frame);
+    const start=box,begin=performance.now(),sx=start.x+start.w/2,sy=start.y+start.h/2;
+    const lift=Math.min(200,Math.hypot(x-sx,y-sy)*.6);
+    const duration=matchMedia('(prefers-reduced-motion: reduce)').matches?0:1050;
+    function move(now){
+      const t=duration?Math.max(0,Math.min(1,(now-begin)/duration)):1;
+      const u=t*t*(3-2*t),w=start.w+(span-start.w)*u+lift*4*u*(1-u),hh=w*height/width;
+      box={x:sx+(x-sx)*u-w/2,y:sy+(y-sy)*u-hh/2,w,h:hh};
+      map.setAttribute('viewBox',[box.x,box.y,w,hh].join(' '));
+      if(t<1)frame=requestAnimationFrame(move);else view();
+    }
+    frame=requestAnimationFrame(move);
   }
   function layoutMap(){
     const matrix=map.getScreenCTM();
